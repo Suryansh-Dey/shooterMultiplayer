@@ -34,6 +34,7 @@ app.get("/CLOSESERVER", (req, res) => {
     server.close()
 })
 
-let server = app.listen(3001, () => {
-    console.log("Server started on port 3001")
+const PORT = 3000
+let server = app.listen(PORT, () => {
+    console.log("Server started on port", PORT)
 })

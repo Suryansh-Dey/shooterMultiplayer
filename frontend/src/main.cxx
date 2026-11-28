@@ -6,6 +6,8 @@
 #include <unordered_map>
 #include <SDL2/SDL.h>
 #include <SDL2/SDL_image.h>
+#include <SDL2/SDL_ttf.h>
+#include <curl/curl.h>
 #include "functions.cxx"
 #include "animation.cxx"
 #include "shooter.cxx"
@@ -20,7 +22,7 @@ int main(int argc, char *argv[])
 	if (argc == 2)
 		serverURL = std::string("http://") + argv[1];
 	else
-		serverURL = "http://vinaiak.ddns.net:3001";
+		serverURL = "http://vinaiak.ddns.net:3000";
 	SDL_Init(SDL_INIT_EVERYTHING);
 	TTF_Init();
 	curl_global_init(CURL_GLOBAL_ALL);
